@@ -1,0 +1,91 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Wissem Lens — تواصل سريع</title>
+  <style>
+    :root{
+      --bg:#0b0b0b;
+      --card:#ffffff;
+      --gold:#e0b12b;
+      --text:#0b0b0b;
+      --muted:#666;
+      --radius:16px;
+      --btn-padding:14px 20px;
+      --maxw:420px;
+    }
+    html,body{height:100%;margin:0;font-family:Inter, "Segoe UI", Tahoma, "Helvetica Neue", Arial; background:linear-gradient(180deg,#080808 0%, #111 100%); display:flex; align-items:center; justify-content:center; color:var(--card)}
+    .card{
+      width:calc(100% - 40px);
+      max-width:var(--maxw);
+      background:var(--card);
+      color:var(--text);
+      border-radius:20px;
+      padding:28px;
+      box-shadow:0 10px 30px rgba(0,0,0,0.45);
+      text-align:center;
+    }
+    .logo{
+      display:flex; gap:12px; align-items:center; justify-content:center;
+      margin-bottom:6px;
+    }
+    .mark{
+      width:72px;height:72px;border-radius:50%;background:var(--gold);display:flex;align-items:center;justify-content:center;font-weight:700;font-size:34px;color:#000;
+      box-shadow:0 6px 18px rgba(224,177,43,0.25);
+    }
+    h1{margin:6px 0 0;font-size:20px;letter-spacing:0.2px;}
+    p.lead{margin:8px 0 18px;color:var(--muted);font-size:14px}
+    .buttons{display:flex;flex-direction:column;gap:12px;margin-top:6px}
+    .btn{
+      display:inline-flex;align-items:center;justify-content:center;gap:10px;
+      border-radius:12px;padding:var(--btn-padding);text-decoration:none;font-weight:700;
+      box-shadow:0 6px 18px rgba(15,15,15,0.08);border:2px solid rgba(0,0,0,0.06);
+      transition:transform .12s ease, box-shadow .12s ease;
+    }
+    .btn:active{transform:translateY(1px)}
+    .btn-wp{background:linear-gradient(90deg,#25D366,#1DA851);color:white;}
+    .btn-ig{background:transparent;color:var(--text);border:2px solid #eee;}
+    .btn-fb{background:var(--gold);color:#000;}
+    .small{font-size:12px;color:var(--muted);margin-top:14px}
+    footer{margin-top:16px;font-size:12px;color:var(--muted)}
+    @media (max-width:420px){
+      .mark{width:64px;height:64px;font-size:30px}
+    }
+  </style>
+</head>
+<body>
+  <div class="card" role="main" aria-label="Wissem Lens quick links">
+    <div class="logo">
+      <div class="mark">G</div>
+      <div style="text-align:right">
+        <div style="font-weight:800;font-size:18px">WISSEM LENS</div>
+        <div style="font-size:12px;color:var(--muted);margin-top:4px">تواصل معنا بسهولة — إمّسح QR أو إختر زر</div>
+      </div>
+    </div>
+
+    <h1>كيف تحب تتواصل؟</h1>
+    <p class="lead">اختر طريقة سريعة: رسالة واتساب، أو تصفّح الإنستغرام، أو الصفحة على فايسبوك.</p>
+
+    <div class="buttons">
+      <a class="btn btn-wp" href="https://wa.me/21653587756" target="_blank" rel="noopener noreferrer">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M20.52 3.48A11.92 11.92 0 1 0 12 23c2.03 0 3.92-.53 5.62-1.53l3.14.83-.83-3.08A11.92 11.92 0 0 0 20.52 3.48z" fill="white" fill-opacity=".06"/><path d="M17.472 14.382c-.372-.186-2.2-1.085-2.54-1.211-.341-.127-.59-.186-.84.187-.248.372-.96 1.21-1.18 1.46-.22.248-.43.28-.802.093-.372-.186-1.57-.578-2.99-1.85-1.1-.98-1.84-2.19-2.06-2.558-.22-.372-.024-.574.164-.758.168-.168.372-.44.558-.66.187-.22.248-.372.372-.62.124-.248.062-.466-.03-.652-.093-.186-.84-2.02-1.155-2.77-.305-.727-.62-.63-.84-.64l-.72-.01c-.248 0-.65.093-.992.44-.341.372-1.3 1.27-1.3 3.1 0 1.83 1.33 3.6 1.52 3.85.186.248 2.63 4.1 6.37 5.75 3.75 1.65 3.75 1.1 4.43 1.03.68-.062 2.2-.9 2.51-1.76.31-.86.31-1.6.22-1.76-.093-.186-.341-.28-.713-.466z" fill="#fff"/></svg>
+        إحكي معاي عالواتساب
+      </a>
+
+      <a class="btn btn-ig" href="https://www.instagram.com/pictures_of_you_8" target="_blank" rel="noopener noreferrer">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5" stroke="currentColor" stroke-width="1.5"/></svg>
+        تصفّح الإنستغرام
+      </a>
+
+      <a class="btn btn-fb" href="https://www.facebook.com/wissem.nassr.1" target="_blank" rel="noopener noreferrer">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M15 3h3v4h-2a3 3 0 0 0-3 3v2h3l-1 4h-2v7h-4v-7H8v-4h2V9a4 4 0 0 1 4-4h3V3z" fill="currentColor"/></svg>
+        افتح صفحتنا على فايسبوك
+      </a>
+    </div>
+
+    <div class="small">ملاحظة: على الهاتف، الضغط على زر واتساب يفتح المحادثة مباشرة.</div>
+    <footer>© Wissem Lens</footer>
+  </div>
+</body>
+</html>
