@@ -1,21 +1,87 @@
-
 <!DOCTYPE html>
 <html lang="ar" dir="rtl">
 <head>
 <meta charset="UTF-8">
-<title>Wissem Links</title>
+<title>Wissem Nassr - Links</title>
 <style>
-body { font-family: Arial; background:#111; color:white; text-align:center; padding:40px; }
-a { display:block; margin:15px auto; padding:15px; width:80%; background:#ff0066; color:white; text-decoration:none; border-radius:10px; font-size:20px; }
-h1 { color:#ffd700; }
+    body {
+        margin: 0;
+        padding: 0;
+        background: #000;
+        font-family: Arial, sans-serif;
+        color: white;
+        text-align: center;
+    }
+
+    .container {
+        width: 100%;
+        max-width: 450px;
+        margin: auto;
+        padding: 25px;
+        margin-top: 40px;
+    }
+
+    h1 {
+        color: #FFD700;
+        font-size: 32px;
+        margin-bottom: 10px;
+    }
+
+    p {
+        color: #ccc;
+        margin-bottom: 30px;
+    }
+
+    .link {
+        display: block;
+        text-decoration: none;
+        background: linear-gradient(90deg, #FFD700, #b8860b);
+        margin: 12px 0;
+        padding: 15px;
+        border-radius: 12px;
+        font-size: 20px;
+        color: black;
+        font-weight: bold;
+        transition: 0.3s;
+    }
+
+    .link:hover {
+        transform: scale(1.05);
+        background: linear-gradient(90deg, #b8860b, #FFD700);
+    }
+
+    .qr-box {
+        background: #111;
+        padding: 15px;
+        border-radius: 15px;
+        border: 2px solid #FFD700;
+        margin-top: 25px;
+    }
+
+    img {
+        width: 180px;
+        margin-top: 10px;
+    }
 </style>
 </head>
-<body>
-<h1>روابط التواصل - Wissem Nassr</h1>
 
-<a href="https://www.instagram.com/pictures_of_you_8" target="_blank">Instagram</a>
-<a href="https://www.facebook.com/wissem.nassr.1" target="_blank">Facebook</a>
-<a href="https://wa.me/21653587756" target="_blank">WhatsApp</a>
+<body>
+
+<div class="container">
+
+    <h1>Wissem Nassr</h1>
+    <p>Photographer — Wissem Lens</p>
+
+    <a class="link" href="https://www.instagram.com/pictures_of_you_8" target="_blank">Instagram</a>
+    <a class="link" href="https://www.facebook.com/wissem.nassr.1" target="_blank">Facebook</a>
+    <a class="link" href="https://wa.me/21653587756" target="_blank">WhatsApp</a>
+
+    <div class="qr-box">
+        <p>Scan QR</p>
+        <img src="https://api.qrserver.com/v1/create-qr-code/?size=200x200&data=https://nassrwissem4111-cell.github.io/wissem-links/" alt="QR Code">
+    </div>
+
+</div>
 
 </body>
 </html>
